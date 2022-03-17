@@ -1,4 +1,5 @@
 Este proyecto fue realizado para la materia de Diseño con Lógica Programable.
+
 Fue realizado por Daniela Berenice Hernández de Vicente A01735346 y Alejandro Armenta Arellano A01734879.
 
 **Descripción del RETO**
