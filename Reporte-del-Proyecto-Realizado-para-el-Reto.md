@@ -15,6 +15,7 @@ Antes de poder empezar a programar o de realmente intentar encontrar una soluci�
 Una vez con este conocimiento fue necesario saber que componentes íbamos a requerir para la solución del reto.
 En este caso se hizo uso de una tarjeta Arty y de un Acelerómetro ADXL345 (Analog Devices), los cuales con actividades previas aprendimos a manejar.
 3. **Diseño conceptual y prototipaje inicial: **
+
 En esta fase lo primero que se realizo fue entender y comprender el lenguaje que processing requiere, para posteriormente realizar una simulación de lo que sería una animación en processing, la cual inicialmente se movería solo con las letras del teclado.
 Una vez con el visto bueno del profesor se pudo empezar a realizar el código de la siguiente etapa.
 4.** Prototipaje de alto nivel y verificación:**
