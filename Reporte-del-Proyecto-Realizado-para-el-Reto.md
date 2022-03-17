@@ -20,13 +20,13 @@ En esta fase lo primero que se realizo fue entender y comprender el lenguaje que
 Una vez con el visto bueno del profesor se pudo empezar a realizar el código de la siguiente etapa en processing.
 De igual manera tuvimos que aprender como alambrar diferentes componentes en VDHL, todo esto con diferentes tareas.
 
-4.**Prototipaje de alto nivel y verificación:**
+4. **Prototipaje de alto nivel y verificación:**
 Gracias a que en la fase 3 aprendimos como alambrar los componentes, pudimos realizar nuestro Top Level, el cual se encuentra anexado en la parte de Code de este repositorio.
 Para este proyecto se tuvieron que integran en vivado diferentes componentes, como por ejemplo el Módulo uart y el Módulo Spi. 
 Al mismo tiempo en el que mi compañero alambraba los componentes en Vivado, yo procedía a realizar el código en ensamblador, el cual por motivos de practicidad solo recibía los datos del sensor y los mandaba directamente mediante comunicación uart hacia processing. 
 Ahora bien, incluso para más practicidad solo tomamos en cuenta los valor del eje X, debido a que crear los rangos de valores sería mucho más fácil.
 Por lo que después procedimos a realizar el código en processing y lo único que se hacía era leer los datos y compararlos los valores, y si se encontraba en cierto rango  nuestro avatar se movía hacia adelante y si se encontraba en otro rango de valores nuestro avatar se movía hacia atrás.
-5.**Pruebas de campo y presentar resultados al Socio Formador:**
+5. **Pruebas de campo y presentar resultados al Socio Formador:**
 En esta última etapa se nos pidió crear un video de una duración máxima de dos minutos en ingles, en donde se explicara a grandes rasgos nuestros códigos y la forma en la que trabaja nuestra solución al reto.
 
 **Link hacia el video:**
