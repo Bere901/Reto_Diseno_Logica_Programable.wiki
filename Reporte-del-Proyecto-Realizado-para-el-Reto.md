@@ -32,4 +32,5 @@ En esta última etapa se nos pidió crear un video de una duración máxima de d
 
 **Link hacia el video:**
 
+[Video explicativo del proyecto en ingles ](https://youtu.be/1kfNe_PhK2U)
 
